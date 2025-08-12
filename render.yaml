@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: drivehire-backend
+    env: python
+    rootDir: backend
+    buildCommand: pip install fastapi uvicorn[standard] requests pyyaml pywebpush
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    plan: free

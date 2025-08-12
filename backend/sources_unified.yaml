@@ -1,0 +1,74 @@
+oems:
+- name: Toyota
+  ats: successfactors
+  company: toyota
+  base: https://career2.successfactors.eu/career/api/public/jobs?company=toyota&limit=100
+  enabled: true
+- name: Hyundai
+  ats: successfactors
+  company: hyundai
+  base: https://career5.successfactors.eu/career/api/public/jobs?company=hyundai&limit=100
+  enabled: true
+- name: Kia
+  ats: successfactors
+  company: kia
+  base: https://career2.successfactors.eu/career/api/public/jobs?company=kia&limit=100
+  enabled: true
+- name: Volvo Cars
+  ats: successfactors
+  company: volvocars
+  base: https://career2.successfactors.eu/career/api/public/jobs?company=volvocars&limit=100
+  enabled: true
+- name: Volkswagen Group
+  ats: smartrecruiters
+  org: volkswagen
+  enabled: true
+tier1:
+- name: Bosch
+  ats: successfactors
+  company: bosch
+  base: https://career2.successfactors.eu/career/api/public/jobs?company=bosch&limit=100
+  enabled: true
+- name: ZF
+  ats: successfactors
+  company: zf
+  base: https://career2.successfactors.eu/career/api/public/jobs?company=zf&limit=100
+  enabled: true
+- name: Continental
+  ats: successfactors
+  company: continental
+  base: https://career2.successfactors.eu/career/api/public/jobs?company=continental&limit=100
+  enabled: true
+- name: Aptiv
+  ats: smartrecruiters
+  org: aptiv
+  enabled: true
+- name: Valeo
+  ats: smartrecruiters
+  org: valeo
+  enabled: true
+- name: Aptiv (Workable example)
+  ats: workable
+  org: aptiv
+  base: https://apply.workable.com/api/v3/accounts/aptiv/jobs
+  enabled: false
+- name: Valeo (SmartRecruiters example)
+  ats: smartrecruiters
+  org: valeo
+  enabled: true
+suppliers:
+- name: Magna
+  ats: workday
+  company: magna
+  base: https://magna-international.wd3.myworkdayjobs.com/wday/cxs/magna-international/Magna/
+  enabled: true
+- name: Lear
+  ats: workday
+  company: lear
+  base: https://learcorp.wd5.myworkdayjobs.com/wday/cxs/learcorp/External/
+  enabled: true
+- name: Example Supplier (iCIMS)
+  ats: icims
+  company: example-supplier
+  base: https://jobs.example-supplier.com/api/jobs/search
+  enabled: false

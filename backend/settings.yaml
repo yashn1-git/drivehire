@@ -1,0 +1,134 @@
+recency_days: 21
+locations:
+- Remote
+- United States
+- Michigan
+- Detroit
+- Ann Arbor
+- Novi
+h1b_required: true
+keywords: []
+company_blacklist:
+- ford
+keyword_blacklist: []
+sources:
+  greenhouse:
+  - lucidmotors
+  - rivian
+  - waymo
+  - nuro
+  - aurora
+  - zoox
+  - torc-robotics
+  - motional
+  - maymobility
+  - luminar
+  - innoviz
+  - mobileye
+  - aeva
+  - ouster
+  - apexai
+  - commaai
+  - ghost
+  - outrider
+  - waabi
+  - kodiak-robotics
+  - wayve
+  - polestar
+  - volvocars
+  - argoai
+  - tu-simple
+  lever:
+  - aurora
+  - zoox
+  - waabi
+  workday:
+  - company: tesla
+    base: https://tesla.wd5.myworkdayjobs.com/wday/cxs/tesla/tesla_external/
+  - company: gm
+    base: https://gm.wd5.myworkdayjobs.com/wday/cxs/gm/GEC/
+  - company: nissan
+    base: https://nissanmotor.wd3.myworkdayjobs.com/wday/cxs/nissanmotor/NissanCareers/
+  - company: subaru
+    base: https://subaruofamerica.wd5.myworkdayjobs.com/wday/cxs/subaruofamerica/Ext/
+  - company: mazda
+    base: https://mazdausa.wd1.myworkdayjobs.com/wday/cxs/mazdausa/USA/
+  - company: lucid
+    base: https://lucidmotors.wd5.myworkdayjobs.com/wday/cxs/lucidmotors/LucidCareers/
+  - company: toyota
+    base: https://toyota.wd1.myworkdayjobs.com/wday/cxs/toyota/tmmc_external/
+  - company: hmg
+    base: https://hyundaicareers.wd3.myworkdayjobs.com/wday/cxs/hyundaicareers/External/
+  - company: kia
+    base: https://kia.wd1.myworkdayjobs.com/wday/cxs/kia/externalsite/
+  - company: bmw
+    base: https://bmwgroup.wd3.myworkdayjobs.com/wday/cxs/bmwgroup/External/
+  - company: jlr
+    base: https://jaguarlandrover.wd3.myworkdayjobs.com/wday/cxs/jaguarlandrover/Experienced/
+  - company: volvo
+    base: https://volvocars.wd3.myworkdayjobs.com/wday/cxs/volvocars/volvocars/
+  - company: polestar
+    base: https://polestar.wd3.myworkdayjobs.com/wday/cxs/polestar/Polestar/
+  - company: mercedes
+    base: https://mercedesbenz.wd3.myworkdayjobs.com/wday/cxs/mercedesbenz/MBGroupCareers/
+  - company: nvidia
+    base: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareersSite/
+  - company: stellantis
+    base: https://stellantis.wd3.myworkdayjobs.com/wday/cxs/stellantis/stellantis/
+  - company: magna
+    base: https://magna-international.wd3.myworkdayjobs.com/wday/cxs/magna-international/Magna/
+  - company: aptiv
+    base: https://aptiv.wd5.myworkdayjobs.com/wday/cxs/aptiv/aptivcareers/
+  - company: zf
+    base: https://zf.wd3.myworkdayjobs.com/wday/cxs/zf/ZF_Career/
+  - company: bosch
+    base: https://bosch.wd3.myworkdayjobs.com/wday/cxs/bosch/External/
+  - company: continental
+    base: https://continental.wd3.myworkdayjobs.com/wday/cxs/continental/Continental/
+  - company: denso
+    base: https://densocareers.wd3.myworkdayjobs.com/wday/cxs/densocareers/DENSO_Careers/
+  - company: aisin
+    base: https://aisin.wd1.myworkdayjobs.com/wday/cxs/aisin/External/
+  - company: hitachi-astemo
+    base: https://hitachiastemo.wd3.myworkdayjobs.com/wday/cxs/hitachiastemo/External/
+  - company: brose
+    base: https://brose.wd3.myworkdayjobs.com/wday/cxs/brose/Jobs/
+  - company: faurecia
+    base: https://forviafaurecia.wd3.myworkdayjobs.com/wday/cxs/forviafaurecia/Faurecia/
+  - company: valeo
+    base: https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo/
+  - company: magnetimarelli
+    base: https://marelli.wd3.myworkdayjobs.com/wday/cxs/marelli/Careers/
+  - company: lear
+    base: https://learcorp.wd5.myworkdayjobs.com/wday/cxs/learcorp/External/
+  - company: adient
+    base: https://adient.wd3.myworkdayjobs.com/wday/cxs/adient/AdientCareers/
+  - company: panasonic-auto
+    base: https://panasonic.wd3.myworkdayjobs.com/wday/cxs/panasonic/Panasonic_Careers/
+  - company: te
+    base: https://te.wd3.myworkdayjobs.com/wday/cxs/te/External/
+  - company: hella
+    base: https://forviahella.wd3.myworkdayjobs.com/wday/cxs/forviahella/HELLA/
+  - company: veoneer
+    base: https://veoneer.wd3.myworkdayjobs.com/wday/cxs/veoneer/External/
+  - company: qualcomm
+    base: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/
+  - company: onsemi
+    base: https://onsemi.wd1.myworkdayjobs.com/wday/cxs/onsemi/External/
+  - company: nxp
+    base: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/NXP/
+  - company: renesas
+    base: https://renesas.wd3.myworkdayjobs.com/wday/cxs/renesas/External/
+  - company: infineon
+    base: https://infineon.wd3.myworkdayjobs.com/wday/cxs/infineon/ExternalJobs/
+  ashby:
+  - appliedintuition
+  - gatik
+  - kodiak-robotics
+  - wayve
+  - ghost
+  - outrider
+  smartrecruiters: []
+  successfactors: []
+  workable: []
+  icims: []
